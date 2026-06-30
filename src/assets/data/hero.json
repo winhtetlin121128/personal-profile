@@ -1,0 +1,31 @@
+[
+    {
+        "id" : 1,
+        "title" : "Film Review",
+        "tech" : ["HTML", "CSS", "JavaScript", "PHP", "SQL", "JSON"],
+        "img" : "filmreviewcard",
+        "app" : "Web App",
+        "desc" : "A Movie discovery and review platform with search, trending movies, and user authentiation.",
+        "process" : "Maintenance"
+    },
+
+    {
+        "id" : 2,
+        "title" : "Mini Mart",
+        "tech" : ["React", "CSS", "JavaScript", "JSON", "Node", "TailwindCss", "SQL"],
+        "img" : "MiniMarket",
+        "app" : "E-Commerce",
+        "desc" : "A simple e-commerce website for shopping daily essentials with cart and product filtering.",
+        "process" : "Still Coding"
+    },
+
+    {
+        "id" : 3,
+        "title" : "Personal Profile",
+        "tech" : ["React", "CSS", "TailwindCss", "JSON", "Vite", "JavaScript"],
+        "img" : "profile",
+        "app" : "Website",
+        "desc" : "My personal portfolio website to showcase skills, projects and experience.",
+        "process" : "Still Coding"
+    }
+]

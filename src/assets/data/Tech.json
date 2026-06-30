@@ -1,0 +1,60 @@
+[
+    {
+        "id" : 1,
+        "title" : "React",
+        "img" : "Reacticon"
+    },
+
+    {
+        "id" : 2,
+        "title" : "JavaScript",
+        "img" : "JavaScript"
+    },
+
+    {
+        "id" : 3,
+        "title" : "HTML5",
+        "img" : "HTML5"
+    },
+
+    {   "id" : 4,
+        "title" : "CSS3",
+        "img" : "CSS3"
+    },
+
+    {
+        "id" : 5,
+        "title" : "Tailwindcss",
+        "img" : "Tailwindcss"
+    },
+
+    {
+        "id" : 6,
+        "title" : "JSON",
+        "img" : "JSONIcon"
+    },
+
+    {
+        "id" : 7,
+        "title" : "TypeScript",
+        "img" : "TypeScript"
+    },
+
+    {
+        "id" : 8,
+        "title" : "SQL",
+        "img" : "SQL"
+    },
+
+    {
+        "id" : 9,
+        "title" : "Github",
+        "img" : "Github"
+    },
+
+    {
+        "id" : 10,
+        "title" : "Figma",
+        "img" : "Figma"
+    }
+]

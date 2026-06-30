@@ -1,0 +1,38 @@
+[
+    {
+        "id" : 1,
+        "pre" : "About Me . . . . . . . .",
+        "title" : "ABOUT ME",
+        "text" : "I’m a passionate Web Developer who loves building digital experiences that are fast, accessible, andvisually appealing. I enjoy turning ideas into realproducts and continuously learning new technologies to grow as a developer.",
+        "icon" : "aboutme",
+        "key" : 1
+    },
+
+    {
+        "id" : 2,
+        "pre" : "Experience . . . . . . . .",
+        "title" : "EXPERIENCE",
+        "text" : "I have experience in building responsive websites and web application using modern technologies like React, Tailwind CSS, and JavaScript. ",
+        "icon" : "experience",
+        "key" : 2
+    },
+
+    {
+        "id" : 1,
+        "pre" : "Education . . . . . . . .",
+        "title" : "EDUCATION",
+        "text" : "I’m currently studying in Computer Science such as frontend & backend. Then I’m trying to get ged and going to join a university. I finished online courses.",
+        "icon" : "education",
+        "key" : 3
+
+    },
+
+    {
+        "id" : 2,
+        "pre" : "Future Plan . . . . . . . .",
+        "title" : "FUTURE PLAN",
+        "text" : "I aim to work on impactful projects, contribute to open source, and grow into a full-stack developer and tech leader.",
+        "icon" : "futureplan",
+        "key" : 4
+    }
+]

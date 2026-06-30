@@ -1,0 +1,154 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: "Recursive";
+  src: url(./assets/fonts/Recursive.ttf)
+}
+
+@font-face {
+  font-family: "losevkaCharonMono";
+  src: url(./assets/fonts/IosevkaCharonMono.ttf);
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url(./assets/fonts/Inter.ttf);
+}
+
+@font-face {
+  font-family: "IndieFlower";
+  src: url(./assets/fonts/IndieFlower.ttf);
+}
+
+@font-face {
+  font-family:  "Inder";
+  src: url(./assets/fonts/Inder.ttf);
+}
+
+/* animation */
+
+@keyframes fadein {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes infade {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes vertical-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes showup {
+  0% {
+    transform: translateY(200px);
+  }
+  30% {
+    transform: translateY(0);
+  }
+}
+
+.project-card {
+  animation: showup 2s linear;
+  animation-timeline: view();
+}
+
+
+.scroll-list:hover {
+  background-color: #09102e;
+  transition: all ease-in-out 0.15s ;
+}
+
+.animation-container {
+  border: white solid 1px;
+  width: 100%;
+}
+
+.carousel:hover .animation-items-container {
+  animation-play-state: paused;
+}
+
+.animation-items-container {
+  width: max-content;
+  will-change: transform;
+  animation:  vertical-scroll 20s linear infinite;
+}
+
+.about-first div {
+  animation: fadein 2s;
+  animation-timeline: view();
+  width: fit-content;
+}
+
+.about-second div {
+  animation: infade 2s;
+  animation-timeline: view();
+  width: fit-content;
+}
+
+body::-webkit-scrollbar {
+  width: 0;
+}
+
+.logo {
+  font-family: "Recursive";
+  font-weight: bold;
+}
+
+.menu-element {
+  font-family: "Recursive";
+  background-color: #1028386b;
+  backdrop-filter: blur(10px);
+}
+
+.menu-element li {
+  padding-left: 15px;
+  padding-right: 15px;
+  height: 40px;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all ease-in-out 0.15s;
+}
+
+.menu-element li:hover {
+  background-color: #c6dae756;
+  backdrop-filter: blur(10px);
+}
+
+.menu-element li:active, .menu-element li:focus {
+  background-color: orange;
+}
+
+.link-account a {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.link-account a img {
+  width: 30px;
+  height: 30px;
+}
+
+.centerline {
+  border: solid 1px white;
+}
